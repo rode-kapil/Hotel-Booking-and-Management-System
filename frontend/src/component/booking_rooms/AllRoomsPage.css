@@ -1,0 +1,36 @@
+.all-rooms-page{
+    max-width:1310px;
+    margin:auto;
+    padding:40px 50px;
+    background:#f4f7fb;
+    min-height:100vh;
+}
+
+.rooms-title{
+    text-align:center;
+    font-size:32px;
+    font-weight:700;
+    margin-bottom:30px;
+    margin-top: 10px;
+}
+
+.filter-container{
+    display:flex;
+    align-items:center;
+    gap:15px;
+    margin-bottom:25px;
+}
+
+.filter-container label{
+    font-weight:600;
+}
+
+.filter-container select{
+    padding:8px 12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+}
+
+.rooms-container{
+    margin-top:30px;
+}

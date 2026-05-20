@@ -1,0 +1,95 @@
+.edit-room-page{
+    padding:40px;
+    display:flex;
+    justify-content:center;
+}
+
+/* Main Card */
+
+.edit-room-card{
+    width:1000px;
+    background:white;
+    display:flex;
+    gap:40px;
+    padding:30px;
+    border-radius:10px;
+    box-shadow:0 6px 25px rgba(0,0,0,0.08);
+}
+
+/* LEFT IMAGE SECTION */
+
+.edit-room-image-section{
+    width:40%;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+
+.room-preview-img{
+    width:100%;
+    height:300px;
+    object-fit:cover;
+    border-radius:8px;
+    margin-bottom:15px;
+}
+
+.image-upload{
+    width:100%;
+}
+
+/* RIGHT FORM SECTION */
+
+.edit-room-details{
+    width:60%;
+}
+
+.edit-room-details h2{
+    margin-bottom:20px;
+    font-size:24px;
+}
+
+/* Form */
+
+.form-group{
+    display:flex;
+    flex-direction:column;
+    margin-bottom:18px;
+}
+
+.form-group label{
+    font-weight:500;
+    margin-bottom:6px;
+}
+
+.form-group input,
+.form-group textarea{
+    padding:10px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:14px;
+}
+
+.form-group textarea{
+    height:90px;
+    resize:none;
+}
+
+/* Buttons */
+
+.button-group{
+    display:flex;
+    gap:15px;
+    margin-top:15px;
+}
+
+/* Messages */
+
+.error-message{
+    color:red;
+    margin-bottom:10px;
+}
+
+.success-message{
+    color:green;
+    margin-bottom:10px;
+}

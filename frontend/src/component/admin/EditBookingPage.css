@@ -1,0 +1,128 @@
+/* Page Layout */
+
+.booking-admin-page{
+background:#f5f7fb;
+min-height:100vh;
+display:flex;
+justify-content:center;
+padding:40px 20px;
+}
+
+
+/* Card */
+
+.booking-admin-card{
+width:100%;
+max-width:850px;
+background:white;
+border-radius:12px;
+box-shadow:0 6px 18px rgba(0,0,0,0.1);
+overflow:hidden;
+padding-bottom:30px;
+}
+
+
+/* Title */
+
+.page-title{
+text-align:center;
+font-size:28px;
+font-weight:600;
+padding:25px 0;
+color:#333;
+border-bottom:1px solid #eee;
+}
+
+
+/* Image */
+
+.room-image-container{
+width:100%;
+height:360px;
+overflow:hidden;
+background:#ddd;
+}
+
+.room-image-container img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+
+/* Sections */
+
+.booking-section{
+padding:20px 30px;
+border-bottom:1px solid #eee;
+}
+
+.booking-section h3{
+margin-bottom:12px;
+color:#222;
+font-size:20px;
+}
+
+.booking-section p{
+margin:6px 0;
+font-size:16px;
+color:#444;
+}
+
+
+/* Button */
+
+.booking-button-container{
+display:flex;
+justify-content:center;
+padding-top:20px;
+}
+
+.archive-booking-btn{
+background:#ff4d4f;
+color:white;
+border:none;
+padding:12px 28px;
+font-size:15px;
+border-radius:6px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.archive-booking-btn:hover{
+background:#e6393b;
+}
+
+
+/* Messages */
+
+.error-message{
+color:red;
+text-align:center;
+margin-top:10px;
+}
+
+.success-message{
+color:green;
+text-align:center;
+margin-top:10px;
+}
+
+
+/* Responsive */
+
+@media (max-width:768px){
+
+.room-image-container{
+height:240px;
+}
+
+.booking-section{
+padding:18px;
+}
+
+.page-title{
+font-size:22px;
+}
+
+}

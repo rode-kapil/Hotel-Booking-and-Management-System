@@ -1,0 +1,96 @@
+.booking-dashboard{
+    max-width:1200px;
+    margin:auto;
+    padding:40px 20px;
+}
+
+/* Header */
+
+.booking-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:25px;
+}
+
+.booking-header h2{
+    font-size:28px;
+    font-weight:600;
+    color:#2c3e50;
+}
+
+/* Search */
+
+.booking-search{
+    padding:10px 14px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    width:250px;
+}
+
+.booking-search:focus{
+    outline:none;
+    border-color:#007bff;
+}
+
+/* Table */
+
+.booking-table-container{
+    background:white;
+    border-radius:10px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    overflow:hidden;
+}
+
+.booking-table{
+    width:100%;
+    border-collapse:collapse;
+    color: white;
+    text-decoration: white;
+}
+
+.booking-table thead{
+    background:#1f3c4d;
+    color:white;
+}
+
+.booking-table th{
+    padding:16px;
+    text-align:left;
+    font-size:14px;
+    letter-spacing:0.5px;
+    color: white;
+}
+
+.booking-table td{
+    padding:15px;
+    border-bottom:1px solid #eee;
+    font-size:14px;
+}
+
+/* .booking-table tr:hover{
+    background:#f8f9fa;
+} */
+
+/* Booking Code */
+
+.code{
+    font-weight:600;
+    color:#021807;
+}
+
+/* Button */
+
+.manage-button{
+    padding:8px 14px;
+    border:none;
+    border-radius:5px;
+    background:#149257;
+    color:white;
+    font-size:13px;
+    cursor:pointer;
+}
+
+.manage-button:hover{
+    background:#0c6f28;
+}

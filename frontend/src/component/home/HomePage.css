@@ -1,0 +1,125 @@
+/* ===== HERO SECTION ===== */
+
+.header-banner {
+    position: relative;
+    height: 85vh;
+    overflow: hidden;
+    margin-top: 30px;
+}
+
+.header-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.55);
+}
+
+.overlay-content {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+}
+
+.overlay-content h1 {
+    font-size: 3rem;
+    font-weight: 600;
+}
+
+.hero-subtitle {
+    font-size: 1.2rem;
+    margin-top: 15px;
+    color: #f1f1f1;
+}
+
+.highlight-text {
+    color: #ff914d;
+}
+
+/* ===== SEARCH SECTION ===== */
+
+.search-section {
+    background: #f8f9fa;
+    padding: 60px 0 40px 0;
+    text-align: center;
+}
+
+.search-heading h2 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.search-heading p {
+    color: #666;
+    margin-bottom: 40px;
+}
+
+.search-box-wrapper {
+    display: flex;
+    justify-content: center;
+}
+
+/* ===== VIEW ALL ROOMS ===== */
+
+.view-all-wrapper {
+    text-align: center;
+    margin: 40px 0;
+}
+
+.view-rooms-home {
+    text-decoration: none;
+    background: #203a43;
+    color: white;
+    padding: 4px 45px;
+    border-radius: 40px;
+    transition: 0.3s;
+}
+
+.view-rooms-home:hover {
+    background: #2c5364;
+}
+
+/* ===== SERVICES ===== */
+
+.home-services {
+    text-align: center;
+    margin: 60px 0 30px 0;
+    font-weight: 600;
+}
+
+.service-section {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding-bottom: 60px;
+}
+
+.service-card {
+    background: white;
+    width: 260px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.08);
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.service-card:hover {
+    transform: translateY(-8px);
+}
+
+.service-card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
